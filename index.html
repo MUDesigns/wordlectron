@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wordlgen Generator</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app">
+    <section class="panel">
+      <header>
+        <p class="eyebrow">Desktop Generator</p>
+        <h1>Wordlgen HTML Builder</h1>
+        <p class="subtext">Enter a five-letter word to build a playable Wordlgen page.</p>
+      </header>
+
+      <form id="wordlgen-form" class="form">
+        <label for="word-input">Target word</label>
+        <div class="input-row">
+          <input id="word-input" name="word" type="text" maxlength="5" autocomplete="off" spellcheck="false" placeholder="e.g. clean" />
+          <button type="submit">Generate</button>
+        </div>
+        <p class="helper">Generated HTML is copied to your clipboard and opened in your default browser.</p>
+      </form>
+
+      <div class="status" id="status" data-tone="neutral">Ready to generate.</div>
+      <div class="path" id="output-path"></div>
+    </section>
+
+    <section class="preview">
+      <div class="card">
+        <h2>What you get</h2>
+        <ul>
+          <li>Standalone Wordlgen HTML file</li>
+          <li>Local play with keyboard support</li>
+          <li>Clipboard ready for sharing</li>
+        </ul>
+      </div>
+      <div class="card muted">
+        <h2>Tip</h2>
+        <p>Use only letters A–Z. The app validates the word before generating.</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="renderer.js"></script>
+</body>
+</html>
